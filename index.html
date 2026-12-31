@@ -117,9 +117,9 @@
           </p>
 
           <p class="hero-secondary">
-            When a photo is taken inside the Realz app, a
-            <strong>public cryptographic proof</strong> can be created for independent verification.
-            That makes it possible to show not just the image, but that it has not been altered after capture.
+            Realz signs a record of the photo it receives. When you share a
+            <strong>verification link</strong>, anyone can see a preview and
+            check whether Realz confirms the signature on the original proof.
           </p>
         </div>
 
@@ -169,29 +169,27 @@
       <div class="container proof-promise-grid">
         <div class="proof-promise-copy">
           <span class="eyebrow">Why Realz exists</span>
-          <h2>Prove your photo was authentically captured, not created or generated</h2>
+          <h2>Give people a record of your capture</h2>
           <p>
-            Realz is for people who want to take part in the fight for reality:
-            people who want to show the world that their own image is real, and
-            people who want confidence that images they receive were captured
-            without being quietly edited afterward.
+            A shared Realz link lets the recipient see the recorded capture time,
+            the public preview and the result of the signature check.
           </p>
         </div>
 
         <div class="audience-grid" aria-label="Who Realz is for">
           <article class="audience-card">
-            <h3>Show your image is real</h3>
+            <h3>Share your capture</h3>
             <p>
-              Share a Realz capture when you want others to see that the photo
-              was taken in Realz and can be independently checked.
+              Give people a link to the proof that Realz created when you
+              uploaded your capture.
             </p>
           </article>
 
           <article class="audience-card">
             <h3>Verify what you receive</h3>
             <p>
-              Ask for a Realz photo when you need more confidence that an image
-              has not been generated, imported, or edited after capture.
+              Open the link to see the signature result. Compare the preview
+              with the image you received.
             </p>
           </article>
 
@@ -210,11 +208,11 @@
       <div class="container">
         <div class="section-heading proof-flow-heading">
           <span class="eyebrow">How verification works</span>
-          <h2>How do I show the world that my photo is unedited?</h2>
+          <h2>What does a verified signature tell me?</h2>
           <p>
-            Realz does not try to guess whether an old image is fake. It helps
-            you create proof at capture time, so others can check that a photo
-            was captured in Realz and preserved through a cryptographic proof.
+            The signature covers the original proof, including a hash of the uploaded photo.
+            The preview and copies shared elsewhere have no separate signature.
+            A valid signature cannot establish whether a depicted event really happened.
           </p>
         </div>
 
@@ -250,7 +248,7 @@
                 </li>
                 <li>
                   <strong>Proof</strong>
-                  <span>The app uploads original + thumbnail, then creates a proof with device security.</span>
+                  <span>The Realz server hashes the uploaded original and signs a proof.</span>
                 </li>
               </ol>
             </div>
@@ -264,7 +262,7 @@
               <div class="verify-proof-card" aria-label="Example verify result">
                 <div class="verify-proof-top">
                   <span class="verify-dot"></span>
-                  <strong>Realz-verified</strong>
+                  <strong>Signature verified</strong>
                 </div>
                 <div class="verify-proof-lines">
                   <span></span>
@@ -280,7 +278,7 @@
                 </li>
                 <li>
                   <strong>Verify reads the proof ID</strong>
-                  <span>The web page receives trust state, timestamps, thumbnail, and signature.</span>
+                  <span>Realz checks the signature on the original proof before sending the public result.</span>
                 </li>
                 <li>
                   <strong>Result is explicit</strong>
@@ -391,7 +389,7 @@
           </article>
 
           <article class="info-card">
-            <h3>Publicly verifiable</h3>
+            <h3>Public verification link</h3>
             <p>
               Once shared, the image gets a public verify link. Other people can check
               the Realz result instead of relying on screenshots or private claims.
